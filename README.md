@@ -2,9 +2,11 @@
 
 ## 📌 Project Overview
 
-This project performs **Traffic Accident Data Analysis** using Python to identify accident patterns based on **weather conditions, road surface conditions, accident severity, time of day, and geographical hotspots**. The analysis includes data cleaning, exploratory data analysis (EDA), visualizations, and an interactive hotspot map.
+This project performs **Traffic Accident Data Analysis using Python** to identify patterns and insights related to weather conditions, road surface conditions, accident severity, time of day, and geographical accident hotspots.
 
-This project was completed as part of the **SkillCraft Technology Data Science Internship – Task 04**.
+The project includes **data cleaning, exploratory data analysis (EDA), data visualization, and geographical analysis** to transform raw traffic accident data into meaningful insights.
+
+An interactive hotspot map is also created using **Folium** to visualize accident locations and identify areas with higher accident concentrations.
 
 ---
 
